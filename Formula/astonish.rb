@@ -4,30 +4,30 @@
 class Astonish < Formula
   desc "AI-powered terminal assistant"
   homepage "https://github.com/SAP/astonish"
-  version "3.9.2"
+  version "3.9.4"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/SAP/astonish/releases/download/v3.9.2/astonish-darwin-amd64"
-      sha256 "342886973aaa8922e7b884103cde7a111cefdcb1a8695fcc055cefd8d795fc59"
+      url "https://github.com/SAP/astonish/releases/download/v3.9.4/astonish-darwin-amd64"
+      sha256 "7ebe5a5f50fd4404eaddd93ead8d2adaf331866d7b21683909432d70802d2aa6"
     end
 
     on_arm do
-      url "https://github.com/SAP/astonish/releases/download/v3.9.2/astonish-darwin-arm64"
-      sha256 "291d78fbd5757dcb5439ad77fc755dec128bde05e5ab7bc72d664622b37b217c"
+      url "https://github.com/SAP/astonish/releases/download/v3.9.4/astonish-darwin-arm64"
+      sha256 "2d3c1c70630c6a7531384324a3475bc2f0c5b1328727eb2557397c8789ba001b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SAP/astonish/releases/download/v3.9.2/astonish-linux-amd64"
-      sha256 "423c2347bcd4ee7c09294e8c6e5d3c9d241625b61926defcd52ada0ada5eb644"
+      url "https://github.com/SAP/astonish/releases/download/v3.9.4/astonish-linux-amd64"
+      sha256 "d7265a508af278420712c9d127eab1083f9da0e7d9536c3a4e50f477d5eab584"
     end
 
     on_arm do
-      url "https://github.com/SAP/astonish/releases/download/v3.9.2/astonish-linux-arm64"
-      sha256 "5ce0db0450df3309fdb0bbaf2d9dd3a3aa1f240ce3d0c6016a78c300a38b5672"
+      url "https://github.com/SAP/astonish/releases/download/v3.9.4/astonish-linux-arm64"
+      sha256 "1180dc619aa3c074b26bdd0af5c0ea7f403067bf326602a884b7283dc8ea5e32"
     end
   end
 
